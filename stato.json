@@ -225,6 +225,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "mays69426/oobabooga-webui",
+    "closure5573/facefusion-fp8",
+    "lrahimi24/applio-fp8",
+    "seleniumartifact/t2i-fp8",
+    "lacquerflaky83/swarmui-cuda",
     "sol1560/Captae",
     "titisseptian-SS/omniroute-explorer",
     "thebodytheory01-commits/final-round-ai-desktop",
@@ -386,5 +391,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-11-29"
+  "ultimo_invio": "2026-11-30"
 }

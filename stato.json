@@ -28,7 +28,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.332",
+  "cc_versione": "2.1.333",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -74,6 +74,14 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "https://huggingface.co/blog/allenai/olmicro",
+    "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+    "https://huggingface.co/blog/nvidia/autofa",
+    "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+    "https://openai.com/business/customer-stories/netomi-2026",
+    "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "https://openai.com/business/customer-stories/smart-biz-it-dots",
     "https://huggingface.co/blog/video-trainium3",
     "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
     "https://huggingface.co/blog/training-swarms",
@@ -225,6 +233,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "uplandmiller/claude-code-cli-studio-x64",
+    "samlheath/ldsr-portable-x64",
+    "itsthecsguy/ratchet",
+    "protobufrafters13/fooocus-fp8",
+    "kiln-port/gpt4all-portable",
     "mays69426/oobabooga-webui",
     "closure5573/facefusion-fp8",
     "lrahimi24/applio-fp8",
@@ -391,5 +404,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-11-30"
+  "ultimo_invio": "2026-12-01"
 }

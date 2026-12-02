@@ -28,7 +28,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.333",
+  "cc_versione": "2.1.334",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -74,6 +74,11 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://huggingface.co/blog/allenai/dr-tulu2",
+    "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+    "https://openai.com/index/openai-aws-reinvent-2026",
+    "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
     "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
     "https://huggingface.co/blog/allenai/olmicro",
     "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
@@ -233,6 +238,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "sherwinvishesh/clara",
+    "mocasus/unprompted",
+    "CodeGeek04/agent-desktop-fleet",
+    "lumtekvn/lumreels",
+    "ernestoalvarado31/claude-desktop-device-manager",
     "uplandmiller/claude-code-cli-studio-x64",
     "samlheath/ldsr-portable-x64",
     "itsthecsguy/ratchet",
@@ -404,5 +414,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-01"
+  "ultimo_invio": "2026-12-02"
 }

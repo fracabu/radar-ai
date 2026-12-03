@@ -2,6 +2,8 @@
   "news_visti": [
     "public-benefit-fund",
     "s1-sec",
+    "joint-statement-post-quantum-cryptography",
+    "security",
     "ipo-close",
     "anthropic-prices-initial-public-offering",
     "roadshow-launch",
@@ -19,7 +21,6 @@
     "singapore-office-opening",
     "distillation-defenses",
     "anthropic-cyber-mission",
-    "security",
     "2026-usage-policy-update",
     "genesis-mission-commitment",
     "cyber-verification-program",
@@ -28,7 +29,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.334",
+  "cc_versione": "2.1.335",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -74,6 +75,17 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "https://openai.com/business/customer-stories/leave-a-nest",
+    "https://openai.com/index/expanding-our-salesforce-partnership",
+    "https://openai.com/index/joint-statement-post-quantum-cryptography",
+    "https://openai.com/business/customer-stories/godaddy",
+    "https://openai.com/business/customer-stories/momentic",
+    "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "https://huggingface.co/blog/allenai/molmoweb2",
+    "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "https://huggingface.co/blog/voice-code-bench",
     "https://huggingface.co/blog/allenai/dr-tulu2",
     "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
     "https://openai.com/index/openai-aws-reinvent-2026",
@@ -238,6 +250,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "wrong-nebula/forma",
+    "matheusmongarde/zapflow",
+    "PrivateInverter/ComfyUI",
+    "xintu1314/screenbench",
+    "Oathbreaker-AI/oathburn",
     "sherwinvishesh/clara",
     "mocasus/unprompted",
     "CodeGeek04/agent-desktop-fleet",
@@ -414,5 +431,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-02"
+  "ultimo_invio": "2026-12-03"
 }

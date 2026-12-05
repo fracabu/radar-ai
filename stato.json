@@ -29,7 +29,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.336",
+  "cc_versione": "2.1.337",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -75,6 +75,9 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://openai.com/index/expanding-ai-access-california-government",
+    "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
     "https://openai.com/index/how-we-measure-alignment",
     "https://openai.com/business/customer-stories/intuit",
     "https://openai.com/business/customer-stories/pillsbury",
@@ -255,6 +258,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "rinbayconra1977/mit-institute-free-ai-api",
+    "okimesem1983/blender-ai-mcp-addon",
+    "Beingmogutter/t3code-extended",
+    "zellige-ai/basinkv",
+    "bekov001/dsh-android",
     "l0K1ngg/how-to-train-your-gpt-zh",
     "scarletdonorhovel/kiri-agent-extended",
     "ForceCarpenterHearth/freellmapi-hub",
@@ -441,5 +449,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-04"
+  "ultimo_invio": "2026-12-05"
 }

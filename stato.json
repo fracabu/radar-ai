@@ -2,6 +2,7 @@
   "news_visti": [
     "public-benefit-fund",
     "s1-sec",
+    "joint-statement-cryptography",
     "joint-statement-post-quantum-cryptography",
     "security",
     "ipo-close",
@@ -75,6 +76,7 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "https://openai.com/index/expanding-ai-access-california-government",
     "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
@@ -258,6 +260,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "nazribenla/jastxmarket",
+    "NandhaKishorM/sthiti",
+    "QuantGeekDev/awesome-ai-archviz",
+    "ethanplusai/designtaste",
+    "criptogus/juridico-open",
     "rinbayconra1977/mit-institute-free-ai-api",
     "okimesem1983/blender-ai-mcp-addon",
     "Beingmogutter/t3code-extended",
@@ -449,5 +456,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-05"
+  "ultimo_invio": "2026-12-06"
 }

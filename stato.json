@@ -1,7 +1,5 @@
 {
   "news_visti": [
-    "public-benefit-fund",
-    "s1-sec",
     "joint-statement-cryptography",
     "joint-statement-post-quantum-cryptography",
     "security",
@@ -11,10 +9,12 @@
     "ai-for-science-expands-foundations-research-institutions",
     "expanding-partnership-gsa",
     "partnerships",
+    "s1-sec",
     "donating-agent-skills-to-the-agentic-ai-foundation",
     "product",
     "open-call-guest-investigators-life-sciences",
     "christopher-stubbs-joins-long-term-benefit-trust",
+    "public-benefit-fund",
     "an-update-on-independent-evaluators",
     "policy",
     "2026-us-midterms",
@@ -260,6 +260,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "HKUDS/Game-Anything",
+    "EL4CTEO/rust-blender-mcp",
+    "mrnote-ai/MRNote",
+    "d3xvn/pawn",
+    "kuraneko1/gemini-desktop-commander-mcp",
     "nazribenla/jastxmarket",
     "NandhaKishorM/sthiti",
     "QuantGeekDev/awesome-ai-archviz",
@@ -456,5 +461,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-06"
+  "ultimo_invio": "2026-12-07"
 }

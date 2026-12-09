@@ -30,7 +30,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.339",
+  "cc_versione": "2.1.340",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -76,6 +76,12 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://huggingface.co/blog/allenai/specter3",
+    "https://huggingface.co/blog/ssh-post-quantum",
+    "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+    "https://openai.com/index/vulnerability-response-with-ai",
+    "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+    "https://openai.com/index/millennium-expands-openai-access",
     "https://huggingface.co/blog/harness-adapters-for-all",
     "https://openai.com/index/joint-statement-recent-advances-cryptography",
     "https://openai.com/index/expanding-ai-access-california-government",
@@ -261,6 +267,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "RitOnchain/awesome-claude-trading",
+    "NVlabs/nanolize",
+    "erkamyaman/sleepytoken",
+    "synvia-corp/Open-Higgsfield",
+    "machina-exm/machinas-ugc-studio",
     "wrong-nebula/sculta",
     "sarvarbekabdupattoyev/dictator-win",
     "liebridunin1973/meshmuse",
@@ -467,5 +478,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-08"
+  "ultimo_invio": "2026-12-09"
 }

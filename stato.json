@@ -30,7 +30,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.340",
+  "cc_versione": "2.1.341",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -76,6 +76,12 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://openai.com/index/violence-interventions-in-chatgpt",
+    "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "https://huggingface.co/blog/recall-eval",
     "https://huggingface.co/blog/allenai/specter3",
     "https://huggingface.co/blog/ssh-post-quantum",
     "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
@@ -267,6 +273,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "fiendpelicanmarch/OllamaDesktop",
+    "mingzi206-gh/GemBridge",
+    "michaelheina/threejs-cinematic-skill-for-agents",
+    "keirioriawy1989/freelane",
+    "yoorrard/hangeul-gosu",
     "RitOnchain/awesome-claude-trading",
     "NVlabs/nanolize",
     "erkamyaman/sleepytoken",
@@ -478,5 +489,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-09"
+  "ultimo_invio": "2026-12-10"
 }

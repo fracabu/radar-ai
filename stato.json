@@ -1,6 +1,7 @@
 {
   "news_visti": [
     "joint-statement-cryptography",
+    "risk-report-updates",
     "joint-statement-post-quantum-cryptography",
     "security",
     "ipo-close",
@@ -30,7 +31,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.341",
+  "cc_versione": "2.1.345",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -76,6 +77,18 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "https://huggingface.co/blog/qvac/transcribepsy2",
+    "https://huggingface.co/blog/phonon-15-languages",
+    "https://huggingface.co/blog/color-speech",
+    "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+    "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+    "https://openai.com/index/investing-in-san-francisco-housing",
+    "https://openai.com/index/honoring-human-rights-defenders",
+    "https://openai.com/policies/au-privacy-information",
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "https://openai.com/index/violence-interventions-in-chatgpt",
     "https://openai.com/index/mazda-openai-automotive-design-astra",
     "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
@@ -273,6 +286,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "51bodila/all-uncensored-ai",
+    "warpdotdev/open-factory-spec",
+    "ThinkOffApp/tensorfold-iphone",
+    "Eas00000n/persona-loop",
+    "bubugx/lumo",
     "fiendpelicanmarch/OllamaDesktop",
     "mingzi206-gh/GemBridge",
     "michaelheina/threejs-cinematic-skill-for-agents",
@@ -489,5 +507,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-10"
+  "ultimo_invio": "2026-12-11"
 }

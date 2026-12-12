@@ -31,7 +31,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.345",
+  "cc_versione": "2.1.346",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -77,6 +77,11 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://openai.com/index/introducing-gpt-6-3-astra",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "https://huggingface.co/blog/training-swarms-part-2",
+    "https://huggingface.co/blog/hf-s3ream",
+    "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
     "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
     "https://huggingface.co/blog/allenai/google-cloud-neurips",
     "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -286,6 +291,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "Jonnyhlkw/muse-xkit",
+    "MANMAY01-bug/local-llm-chat-ui",
+    "AFangTeam/TriBody-Agents",
+    "EH-bitcoin/true-story-video",
+    "gogoymh/ontology-anything",
     "51bodila/all-uncensored-ai",
     "warpdotdev/open-factory-spec",
     "ThinkOffApp/tensorfold-iphone",
@@ -507,5 +517,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-11"
+  "ultimo_invio": "2026-12-12"
 }

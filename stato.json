@@ -291,6 +291,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "O2eg/prompt-and-agent-engineering",
+    "HyunSeob/droidpod",
+    "Generated-Computers/GCPU",
+    "future-agi/omega",
+    "priyankavergadia/fde-cookbook",
     "51bodila/awesome-chatgpt-trading",
     "hejingzhouai/geminidock",
     "ShintoKosei/Opusetta",
@@ -522,5 +527,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-13"
+  "ultimo_invio": "2026-12-14"
 }

@@ -31,7 +31,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.346",
+  "cc_versione": "2.1.347",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -77,6 +77,14 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://openai.com/index/norad-tracks-santa-2026",
+    "https://openai.com/index/meet-skydive",
+    "https://openai.com/index/preserving-human-understanding",
+    "https://openai.com/index/is-insurance-the-answer",
+    "https://openai.com/business/customer-stories/mixi-codex",
+    "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+    "https://huggingface.co/blog/ibm-research/programmatic-inference",
     "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://huggingface.co/blog/training-swarms-part-2",
@@ -291,6 +299,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "walidboulanouar/freefall",
+    "corpdock-ai/corpdock",
+    "springwall/mini-game-video-skill",
+    "AgriciDaniel/prompting-master-brain",
+    "Carm1ne6/jailbreak-every-ai",
     "O2eg/prompt-and-agent-engineering",
     "HyunSeob/droidpod",
     "Generated-Computers/GCPU",
@@ -527,5 +540,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-14"
+  "ultimo_invio": "2026-12-15"
 }

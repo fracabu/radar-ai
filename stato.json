@@ -1,7 +1,7 @@
 {
   "news_visti": [
-    "joint-statement-cryptography",
     "risk-report-updates",
+    "joint-statement-cryptography",
     "model-hardware-standard-arm",
     "disrupting-deceptive-recruitment-russia",
     "security",
@@ -34,7 +34,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.351",
+  "cc_versione": "2.1.352",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -80,6 +80,13 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://openai.com/index/global-post-election-report",
+    "https://openai.com/business/customer-stories/perfectted",
+    "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "https://huggingface.co/blog/allenai/molmo3-vllm",
+    "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+    "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+    "https://huggingface.co/blog/smolswarm",
     "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
@@ -320,6 +327,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "A7s-AI/a7s-builder",
+    "xuliang2024/lowb",
+    "web-casa/divemakeup",
+    "rustyardorg/rustyard",
+    "jidouqie/goldcage",
     "lymvista/DeskDive",
     "nexu-io/opentv",
     "ZSeven-W/craft-flow",
@@ -571,5 +583,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-17"
+  "ultimo_invio": "2026-12-18"
 }

@@ -2,6 +2,8 @@
   "news_visti": [
     "risk-report-updates",
     "joint-statement-cryptography",
+    "expanding-safeguards-ai-research",
+    "safeguards",
     "model-hardware-standard-arm",
     "disrupting-deceptive-recruitment-russia",
     "security",
@@ -22,7 +24,6 @@
     "public-benefit-fund",
     "an-update-on-independent-evaluators",
     "2026-us-midterms",
-    "safeguards",
     "singapore-office-opening",
     "distillation-defenses",
     "anthropic-cyber-mission",
@@ -34,7 +35,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.352",
+  "cc_versione": "2.1.353",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -80,6 +81,14 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://huggingface.co/blog/qwen4-harness-adapters",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "https://openai.com/business/customer-stories/qodo",
+    "https://openai.com/index/market-beyond-your-means",
+    "https://openai.com/index/faster-inference-with-etched",
     "https://openai.com/index/global-post-election-report",
     "https://openai.com/business/customer-stories/perfectted",
     "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -327,6 +336,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "witnesstodark/broken-sky",
+    "ndragun92/gamedev-craft",
+    "kendrekaran/glide",
+    "TianyuCodings/NanoSkydive",
+    "n4wmachine/creator-distill",
     "A7s-AI/a7s-builder",
     "xuliang2024/lowb",
     "web-casa/divemakeup",
@@ -583,5 +597,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-18"
+  "ultimo_invio": "2026-12-19"
 }

@@ -1,14 +1,16 @@
 {
   "news_visti": [
-    "risk-report-updates",
     "joint-statement-cryptography",
+    "policy",
+    "updating-claudes-constitution",
+    "piloting-a-speed-limit",
     "expanding-safeguards-ai-research",
     "safeguards",
     "model-hardware-standard-arm",
     "disrupting-deceptive-recruitment-russia",
     "security",
     "policy-principles-embedded-evaluators",
-    "policy",
+    "risk-report-updates",
     "joint-statement-post-quantum-cryptography",
     "ipo-close",
     "anthropic-prices-initial-public-offering",
@@ -35,7 +37,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.353",
+  "cc_versione": "2.1.355",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -81,6 +83,13 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://openai.com/index/voyager",
+    "https://openai.com/index/gpt-ada-physics",
+    "https://openai.com/index/next-generation-game-development",
+    "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
     "https://huggingface.co/blog/qwen4-harness-adapters",
     "https://openai.com/index/human-oversight-of-ai-research",
     "https://openai.com/index/how-we-built-intelligent-ui",
@@ -336,6 +345,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "yushu-ing/MacOverseas",
+    "qybaihe/skyphone",
+    "AlibabaResearch/SparkDiffusion",
+    "binkljinokef/rea",
+    "biomklfasery/decepticon",
     "Sudhendra/pretrain-index",
     "JoasASantos/artex-arsenal-kit",
     "ftooling/fcode",
@@ -607,5 +621,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-21"
+  "ultimo_invio": "2026-12-22"
 }

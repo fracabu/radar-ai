@@ -37,7 +37,7 @@
     "accenture-embedded-evaluation",
     "life-sciences-verification-program"
   ],
-  "cc_versione": "2.1.357",
+  "cc_versione": "2.1.358",
   "x_visti": [
     "2118674834632978755",
     "2118814753154064501",
@@ -83,6 +83,8 @@
     "2115207004293853358"
   ],
   "feed_visti": [
+    "https://openai.com/index/animating-worlds",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "https://openai.com/index/chatgpt-financial-services-updates",
     "https://openai.com/index/openai-safety-cases-update",
     "https://openai.com/index/opening-an-openai-office-in-canada",
@@ -349,6 +351,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "thom-heinrich/piratecontextprotocol",
+    "erfanzar/inferrax",
+    "zeeekh35k/deepseek-pojia",
+    "bharinosha/deepseek-harness-pojia",
+    "Hajimi0721owo/HachiMic",
     "khang99kl/orca",
     "vunokfertoas/artex",
     "bharinosha/t3code",
@@ -630,5 +637,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-23"
+  "ultimo_invio": "2026-12-24"
 }

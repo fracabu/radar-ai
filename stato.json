@@ -351,6 +351,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "pingdotgg/t3os",
+    "context-dot-dev/blood-browser",
+    "danielwh2/dormer",
+    "OnlyTerp/TerpPilot",
+    "garycaogan/gary-hometown-3d",
     "thom-heinrich/piratecontextprotocol",
     "erfanzar/inferrax",
     "zeeekh35k/deepseek-pojia",
@@ -637,5 +642,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-25"
+  "ultimo_invio": "2026-12-26"
 }

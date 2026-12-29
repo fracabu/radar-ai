@@ -352,6 +352,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "LiteLoaderCC/LiteloaderCC",
+    "EddizEge/nobody",
+    "farrashaykar/not-just-x",
+    "alesha-pro/Tundra",
+    "every-app/openhawk",
     "hawerjamon/gpt-pojia",
     "realMatthewhsu/folkbench-mcp",
     "oy-ai/konyok",
@@ -653,5 +658,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-28"
+  "ultimo_invio": "2026-12-29"
 }

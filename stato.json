@@ -352,6 +352,11 @@
     "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/"
   ],
   "repo_visti": [
+    "anomalyco/bleed",
+    "lusor-ai/phone-cli",
+    "Heman10x-NGU/llama.blood",
+    "lusor-ai/blood-phone",
+    "Keven-Crick/hardwire",
     "andrew-babo/gflow4ai",
     "jotage0410/genealogia-brasil",
     "LayoutXML/Umber-Finch-check",
@@ -663,5 +668,5 @@
     "ChannelCooperStart/capri-ai",
     "0xS4N4TG/kinetograph"
   ],
-  "ultimo_invio": "2026-12-30"
+  "ultimo_invio": "2026-12-31"
 }
